@@ -16,7 +16,7 @@ int main() {
     }
 
     while (completed < n) {
-        int min = 999999; // High initial value to find shortest burst time
+        int min = 999999;
         int pos = -1;
 
         for (i = 0; i < n; i++) {
